@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Says Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Simon Says</h1>
+
+  <div id="controls">
+    <label for="gridSize">Select Difficulty:</label>
+    <select id="gridSize">
+      <option value="2">2x2 (Easy)</option>
+      <option value="3" selected>3x3 (Normal)</option>
+      <option value="4">4x4</option>
+      <option value="5">5x5</option>
+      <option value="6">6x6</option>
+      <option value="7">7x7</option>
+      <option value="8">8x8 (Hard)</option>
+    </select>
+  
+    <label for="themeSelect">Theme:</label>
+    <select id="themeSelect">
+      <option value="pastel" selected>Pastel (Default)</option>
+      <option value="dark">Dark</option>
+      <option value="bw">Black & White</option>
+    </select>
+  
+    <button id="start">Start Game</button>
+  </div>
+
+  <div id="game"></div>
+
+  <div id="scoreDisplay">
+    Score: <span id="currentScore">0</span> |
+    High Score: <span id="highScore">0</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

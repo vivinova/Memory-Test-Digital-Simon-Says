@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  text-align: center;
+  background-color: #fefefc;
+  margin: 0;
+  padding: 30px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+#controls {
+  margin-bottom: 20px;
+}
+
+label, select, button {
+  font-size: 1rem;
+  margin: 0 10px;
+  padding: 10px;
+}
+
+#game {
+  display: grid;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.color-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  cursor: pointer;
+  opacity: 0.8;
+  border: none;
+  transition: opacity 0.3s, transform 0.1s;
+}
+
+.color-button:active,
+.color-button.active {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+#scoreDisplay {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Pastel palette */
+.pastel-0 { background-color: #ffc8c8; }
+.pastel-1 { background-color: #ffe5b4; }
+.pastel-2 { background-color: #fff9b1; }
+.pastel-3 { background-color: #d4f5a7; }
+.pastel-4 { background-color: #a7f0d4; }
+.pastel-5 { background-color: #b8e0ff; }
+.pastel-6 { background-color: #dabaff; }
+.pastel-7 { background-color: #f9c9ff; }
+.pastel-8 { background-color: #e6e6e6; }
+
+
+body.theme-pastel {
+  background-color: #fefefc;
+  color: #333;
+}
+
+body.theme-dark {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+body.theme-bw {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.theme-dark .color-button {
+  filter: brightness(0.9) saturate(0.8);
+}
+
+body.theme-bw .color-button {
+  background-color: #ffffff !important;
+  border: 1px solid #000000;
+}
+
+body.theme-bw .color-button.active {
+  background-color: #000000 !important;
+}
+
+body.theme-dark h1 {
+  color: #ffffff;
+}
+
+body.theme-pastel h1 {
+  color: #333333;
+}
+
+body.theme-bw h1 {
+  color: #000000;
+}
+
+body.theme-pastel #scoreDisplay {
+  color: #333333; /* Dark text */
+}
+
+/* Dark mode */
+body.theme-dark #scoreDisplay {
+  color: #ffffff; /* White text */
+}
+
+/* Black & White mode */
+body.theme-bw #scoreDisplay {
+  color: #000000; /* Black text */
+}
